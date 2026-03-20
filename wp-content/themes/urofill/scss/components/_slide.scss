@@ -1,0 +1,19 @@
+#intro {
+	position: relative;
+	margin: 0;
+	z-index: 0;
+	height: 550px;
+	flex-shrink: 0;
+	background-color: var(--primary);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.intro-content {
+	padding: 34px;
+	h1 {
+		line-height: 1.32;
+		text-wrap: balance;
+		margin-bottom: 20px;
+	}
+}

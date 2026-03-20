@@ -1,0 +1,9 @@
+# gitignore - Specifies intentionally untracked files to ignore
+
+_notes/
+/bower_components/
+/node_modules/
+images/_excluir
+content/
+*.html
+*.log

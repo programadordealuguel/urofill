@@ -1,0 +1,23 @@
+﻿@charset "utf-8";
+// functions scss
+@function r($value) {
+	@return ($value / 16)+rem;
+}
+@function v($var) {
+	@return var(--#{$var});
+}
+:root {
+	--primary: #37B34A;
+	--green-dark: #00504D;
+	--gray: #F5F5F5;
+	--dark: #58595B;
+	--black: #2D2D2D;
+	--hover: #1B8150;
+	--fontDefault: "Poppins", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+	--fontTitle: "Poppins", sans-serif, ;
+	--g2: repeat(2, 1fr);
+	--g3: repeat(3, 1fr);
+	--g4: repeat(4, 1fr);
+	--g5: repeat(5, 1fr);
+	--g6: repeat(6, 1fr);
+}

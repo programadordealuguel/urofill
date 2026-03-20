@@ -1,0 +1,8 @@
+[05-Nov-2024 03:55:05 America/Fortaleza] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home3/hasten73/urofill.com.br/wp-includes/class.wp-styles.php:11
+Stack trace:
+#0 {main}
+  thrown in /home3/hasten73/urofill.com.br/wp-includes/class.wp-styles.php on line 11
+[05-Nov-2024 03:55:06 America/Fortaleza] PHP Fatal error:  Uncaught Error: Undefined constant "ABSPATH" in /home3/hasten73/urofill.com.br/wp-includes/wp-diff.php:13
+Stack trace:
+#0 {main}
+  thrown in /home3/hasten73/urofill.com.br/wp-includes/wp-diff.php on line 13

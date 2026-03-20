@@ -1,0 +1,163 @@
+@media (min-width: 992px) {
+	.hmd {
+		display: none !important
+	}
+	.cp-item {
+		-webkit-transition: all .8s ease;
+		transition: all .8s ease;
+		position: relative;
+		display: inline-block;
+		height: 200px;
+		width: 31%;
+		margin: 1%;
+		&.active {
+			width: 64%
+		}
+	}
+}
+@media (max-width: 991px) {
+	.inner {
+		width: 100%;
+	}
+	html #wpadminbar {
+		height: 0;
+		display: none !important;
+	}
+	html[lang="pt-BR"] {
+		margin-top: 0 !important;
+	}
+	.admin-bar .site-header {
+		margin-top: 0;
+	}
+	.site-branding .logo-link .logo {
+		width: 180px;
+	}
+	a#certificados {
+		font-size: 14px;
+	}
+	.cp-item {
+		margin-bottom: 20px;
+	}
+	.intro-content h1 {
+		font-size: 30px;
+	}
+	h2, #intro-premios h2, section#criador h2, div#content-faq h2 {
+		font-size: 30px;
+	}
+	section#premios-conquistados .g,
+	section#sobre .g {
+		align-items: start;
+	}
+	#premios-conquistados li {
+		margin-bottom: 15px;
+	}
+	#boxes .bg-white p {
+		font-size: 14px;
+	}
+	#thumb-faq {
+		float: none;
+		display: block;
+		margin: 0 0 40px;
+		width: 100%;
+		max-width: 100%;
+		img {
+			width: 100%;
+		}
+	}
+	.sidemenu {
+		padding-top: 120px;
+	}
+}
+@media (min-width: 768px) and (max-width: 991px) {
+	.hsm {
+		display: none !important
+	}
+}
+@media all and (max-width: 767px) {
+	.hxs {
+		display: none !important;
+	}
+	.g {
+		&.xs2 {
+			grid-template-columns: var(--g2)
+		}
+		&.xs3 {
+			grid-template-columns: var(--g3)
+		}
+		&.xs4 {
+			grid-template-columns: var(--g4)
+		}
+		&.c-gap3, &.c-gap4 {
+			grid-column-gap: 0;
+		}
+	}
+	.site-header {
+		padding-top: 10px;
+	}
+	.site-branding .logo-link .logo {
+		max-width: 120px;
+		height: auto
+	}
+	#title_content h1 {
+		font-size: 30px;
+	}
+	#title_content p {
+		font-size: 15px;
+	}
+	#intro {
+		align-items: end;
+		padding-bottom: 15px;
+		height: calc(100dvh - 70px);
+		.intro-content {
+			padding: 15px;
+			background-color: #ffffff9c;
+			h1 {
+				font-size: 24px;
+			}
+		}
+	}
+	aside#call-to-action .btn {
+		margin-top: 40px;
+	}
+	div#material-info .fz16 {
+		font-size: 14px;
+	}
+	.single .secondary {
+		padding-top: 60px;
+	}
+	.site-footer {
+		.text-right {
+			text-align: left
+		}
+		.copy {
+			padding-bottom: 70px;
+			padding-top: 40px;
+			img {
+				margin-top: 40px;
+			}
+		}
+	}
+	.single-especialista {
+		#up-content {
+			padding-top: 0;
+		}
+		.thumb-post {
+			width: 100%
+		}
+	}
+	div#lgpd {
+		font-size: 14px;
+	}
+	span.fw6.pr10.v-middle {
+		display: block;
+	}
+	button.social_share {
+		margin: 0;
+	}
+	#premios-conquistados li {
+		background-size: 18px
+	}
+	.invert-xs{grid-column: 1;grid-row: 1;}
+}
+@media all and (max-width: 479px) {}
+@media all and (max-width: 360px) {}

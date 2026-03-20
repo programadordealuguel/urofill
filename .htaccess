@@ -1,0 +1,30 @@
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .htm .html .css .js .woff
+
+ServerSignature Off
+Options -Indexes
+
+# BEGIN BlockWPLogin
+<IfModule mod_rewrite.c>
+RewriteEngine On
+#RewriteRule ^wp-login.php - [F]
+RewriteRule ^epanel/?$ /wp-elogin.php [QSA,L]
+</IfModule>
+# END BlockWPLogin
+
+
+# BEGIN WordPress
+# As diretrizes (linhas) entre "BEGIN WordPress" e "END WordPress" são
+# geradas dinamicamente e só devem ser modificadas através de filtros do WordPress.
+# Quaisquer alterações nas diretivas entre esses marcadores serão sobrescritas.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /urofill/
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /urofill/index.php [L]
+</IfModule>
+
+# END WordPress

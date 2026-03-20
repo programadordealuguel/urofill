@@ -1,0 +1,1043 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Camila\n"
+"POT-Creation-Date: 2022-03-16 15:58-0300\n"
+"PO-Revision-Date: 2022-03-16 15:58-0300\n"
+"Last-Translator: Disner <disner.e@gmail.com>\n"
+"Language-Team: Disner <disner.e@gmail.com>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.1\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: style.css\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: comments.php:17
+msgid ""
+"This post is password protected. Enter the password to view any comments."
+msgstr ""
+"Está publicação é protegida por senha. Digite a senha para ver seus "
+"comentários"
+
+#: comments.php:26
+#, php-format
+msgid "One Response to %2$s"
+msgid_plural "%1$s Responses to %2$s"
+msgstr[0] "Uma comentário para"
+msgstr[1] "%1$s Comentários em %2$s"
+
+#: functions.php:25 functions.php:32
+msgid "Current theme requires WordPress 5 or higher."
+msgstr ""
+
+#: functions.php:26 functions.php:33
+#, php-format
+msgid "Please <a href=\"%s\">upgrade WordPress</a>"
+msgstr ""
+
+#: functions.php:87
+msgid "Primary Navigation"
+msgstr "Navegação primária"
+
+#: functions.php:88
+msgid "Footer Navigation"
+msgstr ""
+
+#: functions.php:137
+msgid "<h3>Não encontrado</h3>"
+msgstr ""
+
+#: functions.php:138
+msgid "<p>A página solicitada não foi encontrada.</p>"
+msgstr ""
+
+#: lib/admins.php:89
+msgid "Views"
+msgstr ""
+
+#: lib/admins.php:127
+msgid "Imagem"
+msgstr "Imagem"
+
+#: lib/admins.php:310
+msgid "Limpar cache"
+msgstr ""
+
+#: lib/admins.php:347
+msgid "Default Author"
+msgstr ""
+
+#: lib/admins.php:453
+msgid "Theme update error."
+msgstr ""
+
+#: lib/admins.php:454
+msgid ""
+"Please contact the developer <a href=\"https://elton.disner.com.br\">at this "
+"link</a> or whichever way you prefer."
+msgstr ""
+
+#: lib/avatar.php:5
+msgid "Problem"
+msgstr ""
+
+#: lib/avatar.php:28 lib/avatar.php:30
+msgid "Choose image"
+msgstr ""
+
+#: lib/avatar.php:47
+msgid "User Avatar"
+msgstr ""
+
+#: lib/avatar.php:51
+msgid "Avatar image: "
+msgstr ""
+
+#: lib/avatar.php:56
+msgid "Upload Image"
+msgstr ""
+
+#: lib/avatar.php:64
+msgid "Remove avatar:"
+msgstr ""
+
+#: lib/avatar.php:231
+msgid "Remove"
+msgstr ""
+
+#: lib/avatar.php:239
+msgid "Select"
+msgstr ""
+
+#: lib/avatar.php:244
+msgid "Submit"
+msgstr ""
+
+#: lib/breadcrumb.php:8
+msgid "Home"
+msgstr ""
+
+#: lib/breadcrumb.php:88
+msgid "Author archive for "
+msgstr ""
+
+#: lib/breadcrumb.php:114
+msgid "Pesquisa por: "
+msgstr ""
+
+#: lib/breadcrumb.php:117
+msgid "Error 404"
+msgstr ""
+
+#: lib/breadcrumb.php:121
+#, php-format
+msgid " ( Page %s )"
+msgstr ""
+
+#: lib/breadcrumb.php:124
+msgid "Blog"
+msgstr ""
+
+#: lib/content.php:92
+msgid "&laquo; Previous"
+msgstr ""
+
+#: lib/content.php:92
+msgid "Next &raquo;"
+msgstr ""
+
+#: lib/content.php:284
+#, php-format
+msgid "<span class=\"%1$s hidden\">Published</span> %2$s"
+msgstr ""
+
+#: lib/content.php:287
+#, php-format
+msgid "<span class=\"%1$s\">By</span> %2$s"
+msgstr "<span class=\"%1$s\">Por</span> %2$s"
+
+#: lib/content.php:287
+#, php-format
+msgid "View all posts by %s"
+msgstr "Ver todos os posts de %s"
+
+#: lib/content.php:292
+#, php-format
+msgid "<span class=\"%1$s\"> %2$s"
+msgstr ""
+
+#: lib/content.php:297
+#, php-format
+msgid "<span class=\"%1$s\">Tagged</span> %2$s"
+msgstr "<span class=\"%1$s\">Tag</span> %2$s"
+
+#: lib/content.php:302
+msgid "Edit"
+msgstr "Editar"
+
+#: lib/content.php:429
+msgid "More information"
+msgstr "Mais informações"
+
+#: lib/content.php:431
+msgid "Yes, I accept cookies"
+msgstr "Sim, eu aceito cookies."
+
+#: lib/defaults.php:27
+msgid "Tag Cloud"
+msgstr "Nuvem de Tags"
+
+#: lib/defaults.php:29
+msgid "Random posts"
+msgstr "Posts aleatórios"
+
+#: lib/metabox.php:42
+msgid "SEO"
+msgstr ""
+
+#: lib/metabox.php:168
+msgid "Slide"
+msgstr ""
+
+#: lib/metabox.php:283
+msgid "Dados"
+msgstr ""
+
+#: lib/metabox.php:384
+msgid "Link"
+msgstr ""
+
+#: lib/metabox.php:478
+msgid "Imagem lateral"
+msgstr ""
+
+#: lib/misc.php:231
+msgid "All"
+msgstr ""
+
+#: lib/wp-fields.php:9
+msgid "Outras informações"
+msgstr ""
+
+#: lib/wp-fields.php:16
+msgid "Especialidade"
+msgstr ""
+
+#: lib/wp-fields.php:26
+msgid "CRM"
+msgstr ""
+
+#: lib/wp-fields.php:37
+msgid "Doctoralia"
+msgstr ""
+
+#: lib/wp-fields.php:47
+msgid "LinkedIn"
+msgstr ""
+
+#: lib/wp-fields.php:57
+msgid "Lattes"
+msgstr ""
+
+#: lib/wp-navwalker.php:366
+msgid "Add a menu"
+msgstr ""
+
+#: search.php:7
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Resultados da busca para: %s"
+
+#: search.php:22
+#, php-format
+msgid "No results for: %s"
+msgstr ""
+
+#: sidebar-title.php:24
+#, php-format
+msgid "Daily Archives: <span>%s</span>"
+msgstr "Arquivos Diários: <span>%s</span>"
+
+#: sidebar-title.php:26
+#, php-format
+msgid "Monthly Archives: <span>%s</span>"
+msgstr "Arquivos Mensais:<span>%s</ span>"
+
+#: sidebar-title.php:28
+#, php-format
+msgid "Yearly Archives: <span>%s</span>"
+msgstr "Arquivos Anuais: <span>%s</span>"
+
+#. Theme Name of the plugin/theme
+msgid "Korp 2022"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://eclass.com.br/license"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Tema desenvolvido especialmente para site korp.com.br Por <a href=\"https://"
+"elton.disner.com.br/\">ED</a>"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "ED"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "http://www.elton.disner.com.br"
+msgstr ""
+
+#~ msgid "Username"
+#~ msgstr "Usuário"
+
+#~ msgid "Password"
+#~ msgstr "Senha"
+
+#~ msgid "Remember Me"
+#~ msgstr "Relembrar"
+
+#~ msgid "Log In"
+#~ msgstr "Logar"
+
+#~ msgid "Do you want to import Content?"
+#~ msgstr "Você deseja importar conteúdo?"
+
+#~ msgid "Add Content"
+#~ msgstr "Adicionar Conteúdo"
+
+#~ msgid "Replace imported Content"
+#~ msgstr "Substituir o conteúdo importado"
+
+#~ msgid "Close"
+#~ msgstr "Fechar"
+
+#~ msgid "Page %s"
+#~ msgstr "Página  %s"
+
+#~ msgid "<span class=\"%1$s\">Published</span> %2$s"
+#~ msgstr "<span class=\"%1$s\">Publicado</span> %2$s"
+
+#~ msgid "Leave a comment"
+#~ msgstr "Comentários"
+
+#~ msgid "1 Comment"
+#~ msgstr "1 Comentário"
+
+#~ msgid "% Comments"
+#~ msgstr "% Comentários"
+
+#~ msgid "Pages"
+#~ msgstr "Páginas"
+
+#~ msgid "Previous Post"
+#~ msgstr "Post Anterior"
+
+#~ msgid "Next Post"
+#~ msgstr "Próximo Post"
+
+#~ msgid "%s on "
+#~ msgstr "%s em"
+
+#~ msgid "%1$s at %2$s"
+#~ msgstr "%1$s de %2$s"
+
+#~ msgid "(Edit)"
+#~ msgstr "(Edit)"
+
+#~ msgid "Your comment is awaiting moderation."
+#~ msgstr "Seu comentário aguarda moderação."
+
+#~ msgid "Theme Options"
+#~ msgstr "Opções do Tema"
+
+#~ msgid "Settings saved."
+#~ msgstr "Configurações salvas."
+
+#~ msgid "Settings restored."
+#~ msgstr "Configurações restauradas com sucesso."
+
+#~ msgid "Save Changes"
+#~ msgstr "Salvar Alterações"
+
+#~ msgid "Reset to Default"
+#~ msgstr "Restaurar ao padrão"
+
+#~ msgid "Change Header Image"
+#~ msgstr "Alterar Imagem do Cabeçalho"
+
+#~ msgid "Remove header image"
+#~ msgstr "Remover imagem de cabeçalho"
+
+#~ msgid "Set header image"
+#~ msgstr "Definir Imagem de Cabeçalho"
+
+#~ msgid "Item Attributes"
+#~ msgstr "Atributos do Item"
+
+#~ msgid "Novo item"
+#~ msgstr "Novo item"
+
+#~ msgid "Remover imagem"
+#~ msgstr "Remover imagem"
+
+#~ msgid "Items list"
+#~ msgstr "Lista de itens"
+
+#~ msgid "Items list navigation"
+#~ msgstr "Navegação por lista"
+
+#~ msgid "Filter items list"
+#~ msgstr "Filtrar lista de itens"
+
+#~ msgid "Categories"
+#~ msgstr "Categorias"
+
+#~ msgid "Block style"
+#~ msgstr "Estilo do widget"
+
+#~ msgid "Post style"
+#~ msgstr "Estilo da postagem"
+
+#~ msgid "Simple text"
+#~ msgstr "Texto simples"
+
+#~ msgid "All pages"
+#~ msgstr "Todas as Páginas"
+
+#~ msgid "Selected pages"
+#~ msgstr "Páginas:"
+
+#~ msgid "All pages except selected"
+#~ msgstr "Todas as páginas exceto selecionada"
+
+#~ msgid "Header"
+#~ msgstr "Cabeçalho"
+
+#~ msgid "Show headline"
+#~ msgstr "Mostrar Titulo"
+
+#~ msgid "Yes"
+#~ msgstr "Sim"
+
+#~ msgid "Show slogan"
+#~ msgstr "Exibir Slogan"
+
+#~ msgid "Make the header clickable"
+#~ msgstr "Faça o cabeçalho clickable "
+
+#~ msgid "Header link"
+#~ msgstr "Link do cabeçalho"
+
+#~ msgid "Used when \"Make the header clickable\" is enabled"
+#~ msgstr "Usado quando \"Fazer o cabeçalho clicável\" está habilitada"
+
+#~ msgid "Navigation Menu"
+#~ msgstr "Menu de Navegação"
+
+#~ msgid "Show home item"
+#~ msgstr "Exibir item Home"
+
+#~ msgid "Home item caption"
+#~ msgstr "Legenda do item Home"
+
+#~ msgid "Used when \"Show home item\" is enabled"
+#~ msgstr "Usado quando o \"Exibir item Home\" está habilitado"
+
+#~ msgid "Highlight active categories"
+#~ msgstr "Realçar categorias ativas"
+
+#~ msgid "Trim long menu items"
+#~ msgstr "Aparar itens longos do menu"
+
+#~ msgid "Limit each item to [N] characters"
+#~ msgstr "Limitar cada item para [N] caracteres"
+
+#~ msgid "(characters). Used when \"Trim long menu items\" is enabled"
+#~ msgstr ""
+#~ "(caracteres). Usado quando \"Aparar itens longos do menu\" está ativado"
+
+#~ msgid "Limit each subitem to [N] characters"
+#~ msgstr "Limitar cada subitem para [N] caracteres"
+
+#~ msgid "Default menu source"
+#~ msgstr "Fonte padrão do menu"
+
+#~ msgid "Displayed when Appearance > Menu > Primary menu is not set"
+#~ msgstr "Exibido quando Aparência > Menu > Menu Primário não está definido"
+
+#~ msgid "Use not stylized menu"
+#~ msgstr "Aparar itens longos do menu"
+
+#~ msgid "Posts"
+#~ msgstr "Posts"
+
+#~ msgid "Show navigation links at the top of front posts page"
+#~ msgstr ""
+#~ "Mostrar links de navegação na parte superior da página inicial de "
+#~ "publicações"
+
+#~ msgid "Show navigation links at the top of posts page"
+#~ msgstr "Mostrar links de navegação no topo da página de publicações"
+
+#~ msgid "Show navigation links at the bottom of posts page"
+#~ msgstr ""
+#~ "Mostrar links de navegação na parte inferior da página de publicações"
+
+#~ msgid "Show top navigation links in single post view"
+#~ msgstr ""
+#~ "Mostrar links de navegação superior na visualização de publicações "
+#~ "individuais"
+
+#~ msgid "Show bottom navigation links in single post view"
+#~ msgstr ""
+#~ "Mostrar links de navegação inferiores na visualização de publicações "
+#~ "individuais"
+
+#~ msgid "Trim long navigation links in single post view"
+#~ msgstr ""
+#~ "Aparar links de navegação longos na visualização de publicação individual"
+
+#~ msgid "Limit each link to [N] characters"
+#~ msgstr "Limitar cada item para [N] caracteres"
+
+#~ msgid ""
+#~ "(characters). Used when \"Trim long navigation links in single post view"
+#~ "\" is enabled"
+#~ msgstr ""
+#~ "(caracteres). Usado quando \"Aparar links de navegação longos na "
+#~ "visualização de publicação individual\" está ativada"
+
+#~ msgid "Featured Image"
+#~ msgstr "Imagem em destaque"
+
+#~ msgid "Use featured image as thumbnail"
+#~ msgstr "Usar imagem em destaque como miniatura"
+
+#~ msgid "Use auto thumbnails"
+#~ msgstr "Usar miniaturas automáticas"
+
+#~ msgid ""
+#~ "Generate post thumbnails automatically (use the first image from the post "
+#~ "gallery)"
+#~ msgstr ""
+#~ "Gerar miniaturas de publicações automaticamente (usar a primeira imagem "
+#~ "da galeria da publicação)"
+
+#~ msgid "Thumbnail width"
+#~ msgstr "Largura da miniatura"
+
+#~ msgid "Thumbnail height"
+#~ msgstr "Altura da miniatura"
+
+#~ msgid "Excerpt"
+#~ msgstr "Resumo"
+
+#~ msgid "Use auto excerpts"
+#~ msgstr "Usar resumos automáticos"
+
+#~ msgid ""
+#~ "Generate post excerpts automatically (When neither more-tag nor post "
+#~ "excerpt is used)"
+#~ msgstr ""
+#~ "Gerar resumos automáticos de publicações (Quando nem a tag mais nem "
+#~ "resumo de publicação é usado)"
+
+#~ msgid "Excerpt length"
+#~ msgstr "Comprimento do resumos "
+
+#~ msgid "(words). Used when \"Use auto excerpts\" is enabled"
+#~ msgstr "(palavras). Usado quando \"Usar resumos automáticos\" está ativado"
+
+#~ msgid "Excerpt balance"
+#~ msgstr "Balanço do resumo"
+
+#~ msgid "Apply excerpt tag filter"
+#~ msgstr "Aplicar filtro da tag no resumo"
+
+#~ msgid "Allowed excerpt tags"
+#~ msgstr "Habilitada tags de resumo"
+
+#~ msgid "Used when \"Apply excerpt tag filter\" is enabled"
+#~ msgstr "Usado quando \"Aplicar filtro da tag resumo\" está ativado"
+
+#~ msgid "Show random posts on 404 page"
+#~ msgstr "Mostrar publicações aleatórias na página 404"
+
+#~ msgid "Title for random posts"
+#~ msgstr "Título para publicações aleatórias"
+
+#~ msgid "Used when \"Show random posts on 404 page\" is enabled"
+#~ msgstr ""
+#~ "Usado quando \"Mostrar publicações aleatórias na página 404\" está ativado"
+
+#~ msgid "Show tags on 404 page"
+#~ msgstr "Mostrar tags na página 404"
+
+#~ msgid "Title for tags"
+#~ msgstr "Titulo para tags"
+
+#~ msgid "Used when \"Show tags on 404 page\" is enabled"
+#~ msgstr "Usado quando \"Mostrar tags na página 404\" está ativado"
+
+#~ msgid "Comments"
+#~ msgstr "Comentários"
+
+#~ msgid "Allow Comments"
+#~ msgstr "Permitir Comentários"
+
+#~ msgid "Use smilies in comments"
+#~ msgstr "Use smilies nos comentários"
+
+#~ msgid "Yes. Used when \"Allow Comments\" is enabled"
+#~ msgstr "Sim. Usado quando \"Permitir comentários\" está ativado"
+
+#~ msgid "Sidebars"
+#~ msgstr "Sidebars"
+
+#~ msgid "Default widgets style"
+#~ msgstr "Estilo padrão"
+
+#~ msgid "Primary sidebar"
+#~ msgstr "Barra Lateral Esquerda"
+
+#~ msgid "Secondary sidebar"
+#~ msgstr "Barra Lateral Direita"
+
+#~ msgid "Nav sidebars"
+#~ msgstr "Sidebar da Barra de  Navegação"
+
+#~ msgid "Top sidebars"
+#~ msgstr "Sidebar Superiores"
+
+#~ msgid "Bottom sidebars"
+#~ msgstr "Sidebar Inferiores"
+
+#~ msgid "Header sidebars"
+#~ msgstr "Sidebars de cabeçalho"
+
+#~ msgid "Footer sidebars"
+#~ msgstr "Sidebar do Rodapé"
+
+#~ msgid "Footer"
+#~ msgstr "Rodapé"
+
+#~ msgid "Override default theme footer content"
+#~ msgstr "Sobrepor o conteúdo padrão do rodapé do tema"
+
+#~ msgid "Footer content"
+#~ msgstr "Conteúdo do Rodapé:"
+
+#~ msgid "<strong>XHTML:</strong> You can use these tags: <code>%s</code>"
+#~ msgstr ""
+#~ "<strong>XHTML:</strong> Pode usar as seguintes tags: <code>%s</code>"
+
+#~ msgid "Used when \"Override default theme footer content\" is enabled"
+#~ msgstr ""
+#~ "Usado quando \"Sobrepor o conteúdo padrão do rodapé do tema\" está ativado"
+
+#~ msgid "Headings for the posts page"
+#~ msgstr "Títulos para a página de publicações"
+
+#~ msgid "Tag for the headline"
+#~ msgstr "Tag para o titulo"
+
+#~ msgid "Tag for the slogan"
+#~ msgstr "Tag para o slogan"
+
+#~ msgid "Tag for the article"
+#~ msgstr "Tag para o artigo"
+
+#~ msgid "Tag for the widgets"
+#~ msgstr "Tag para os widgets"
+
+#~ msgid "Headings for the single post or page"
+#~ msgstr "Títulos para a publicação individual ou página"
+
+#~ msgid "Show in Pages Menu"
+#~ msgstr "Mostrar no menu Páginas"
+
+#~ msgid "Show as Separator in Pages Menu"
+#~ msgstr "Mostrar como separador no menu"
+
+#, fuzzy
+#~ msgid "Title in Pages Menu"
+#~ msgstr "Título no menu"
+
+#~ msgid "Show Title on Page"
+#~ msgstr "Mostra de título na página"
+
+#~ msgid "Show Header on Page"
+#~ msgstr "Mostrar cabeçalho na página"
+
+#~ msgid "Show Default Sidebar on Page"
+#~ msgstr "Mostar Sidebar Padrão"
+
+#~ msgid "Show Secondary Sidebar on Page"
+#~ msgstr "Mostrar barra lateral direita na página"
+
+#~ msgid "Show Title on Single Page"
+#~ msgstr "Mostrar Titulo na Páginas do Post"
+
+#~ msgid "Appearance:"
+#~ msgstr "Aparência:"
+
+#~ msgid "Show widget on:"
+#~ msgstr "Mostrar widget em:"
+
+#~ msgid "Front page"
+#~ msgstr "Página inicial"
+
+#~ msgid "Single posts"
+#~ msgstr "Página do Post"
+
+#~ msgid "Single pages"
+#~ msgstr "Páginas individuais"
+
+#~ msgid "Posts page"
+#~ msgstr "Página de publicações"
+
+#~ msgid "Page IDs (comma separated)"
+#~ msgstr "Página IDs (separados por vírgula)"
+
+#~ msgid "Item Archives"
+#~ msgstr "Arquivos"
+
+#~ msgid "Empty ad slot (#%s)!"
+#~ msgstr "Espaço de anúncio vazio (#%s)!"
+
+#~ msgid "Top"
+#~ msgstr "Topo"
+
+#~ msgid "Log in"
+#~ msgstr "Login"
+
+#~ msgid "Primary Widget Area"
+#~ msgstr "Barra Lateral"
+
+#~ msgid "Secondary Widget Area"
+#~ msgstr "Barra lateral Direita"
+
+#~ msgid "sidebar default"
+#~ msgstr "Barra Lateral Padrão"
+
+#~ msgid "block"
+#~ msgstr "widget"
+
+#~ msgid "post"
+#~ msgstr "post"
+
+#~ msgid "simple text"
+#~ msgstr "Texto simples"
+
+#~ msgid ""
+#~ "Apologies, but the page you requested could not be found. Perhaps "
+#~ "searching will help."
+#~ msgstr " Talvez a pesquisa possa ajudar."
+
+#~ msgid "Return to %s"
+#~ msgstr "Voltar para %s"
+
+#~ msgid "Full size is %s pixels"
+#~ msgstr "Tamanho real em %s pixels."
+
+#~ msgid "Link to full-size image"
+#~ msgstr "Link para a imagem original"
+
+#~ msgid "This gallery contains <a %1$s>%2$s photo</a>."
+#~ msgid_plural "This gallery contains <a %1$s>%2$s photos</a>."
+#~ msgstr[0] ""
+#~ "Esta galeria contém <a href=\\\"%1$s\\\" rel=\\\"bookmark\\\">%2$s fotos</"
+#~ "a> ."
+#~ msgstr[1] ""
+#~ "Esta galeria contém <a href=\\\"%1$s\\\" rel=\\\"bookmark\\\">%2$s fotos</"
+#~ "a> ."
+
+#~ msgid "Permalink to %s"
+#~ msgstr "Link Permanente para %s"
+
+#~ msgid "%d queries. %s seconds."
+#~ msgstr "%d consultas. %s segundos."
+
+#~ msgid "Current theme requires WordPress 3.0 or higher."
+#~ msgstr "tema atual requer WordPress 3.0 ou superior."
+
+#, fuzzy
+#~ msgid ""
+#~ "Please <a href=\"%s\">upgrade WordPress</a>, or <a href=\"%s\">use an "
+#~ "earlier version of eClass (2.6 - 3.1)</a> to create themes for WordPress "
+#~ "2.6-2.9."
+#~ msgstr ""
+#~ "Por favor <a href=\"%s\">atualizar WordPress</a> , ou <a href=\"%s\">usar "
+#~ "uma versão anterior do Artisteer (2,6-3,1)</a> para criar temas para "
+#~ "WordPress 2,6-2,9."
+
+#~ msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+#~ msgstr "Leia Mais<span class=\"meta-nav\">&rarr;</span>"
+
+#~ msgid "Not Found"
+#~ msgstr "Desculpa, nada encontrado"
+
+#~ msgid "Page Header Image"
+#~ msgstr "Imagem do cabeçalho"
+
+#~ msgid "Post Header Image"
+#~ msgstr "Imagem de Cabeçalho"
+
+#~ msgid "View all posts in %s"
+#~ msgstr "﻿Ver todas as postagens da tag %s"
+
+#~ msgid "Advertisement"
+#~ msgstr "Publicidade"
+
+#~ msgid ""
+#~ "Use the %s short code to insert these ads into posts, text widgets or "
+#~ "footer"
+#~ msgstr ""
+#~ "Use o código curto %s para inserir esses anúncios em publicações, widgets "
+#~ "de texto ou rodapé"
+
+#~ msgid "Example:"
+#~ msgstr "Exemplo:"
+
+#~ msgid "Ad code #%s:"
+#~ msgstr "Código de anúncio #%s:"
+
+#~ msgid "All Items"
+#~ msgstr "Todos os Itens"
+
+#~ msgid "Add New Item"
+#~ msgstr "Adicionar novo item"
+
+#~ msgid "Add New"
+#~ msgstr "Adicionar Novo"
+
+#~ msgid "New Item"
+#~ msgstr "Novo Item"
+
+#~ msgid "Edit Item"
+#~ msgstr "Editar Item"
+
+#~ msgid "Update Item"
+#~ msgstr "Atualizar item"
+
+#~ msgid "View Item"
+#~ msgstr "Ver item"
+
+#~ msgid "View Items"
+#~ msgstr "Ver itens"
+
+#~ msgid "Search Item"
+#~ msgstr "Pesquisar Item"
+
+#~ msgid "Not found"
+#~ msgstr "Desculpa, não encontramos conteúdo para este link "
+
+#~ msgid "Not found in Trash"
+#~ msgstr "Nada na lixeira"
+
+#~ msgid "Separate items with commas"
+#~ msgstr "Separar itens com vírgula"
+
+#~ msgid "Use this widget to add one of your custom menus as a widget."
+#~ msgstr "Use this widget to add one of your custom menus as a widget."
+
+#~ msgid "Vertical Menu"
+#~ msgstr "Menu Vertical"
+
+#~ msgid "Title:"
+#~ msgstr "Título"
+
+#~ msgid "Source"
+#~ msgstr "Fonte"
+
+#~ msgid "No menus have been created yet. <a href=\"%s\">Create some</a>."
+#~ msgstr "Nenhum menu foi criado ainda. <a href=\"%s\">Criar menu</a>."
+
+#~ msgid "Select Menu:"
+#~ msgstr "Selecionar menu:"
+
+#~ msgid "Login form"
+#~ msgstr "Formulário de login"
+
+#~ msgid "Dashboard"
+#~ msgstr "Painel de Controle"
+
+#~ msgid "Publish"
+#~ msgstr "Publicar"
+
+#~ msgid "Log out"
+#~ msgstr "Sair"
+
+#~ msgid "Register"
+#~ msgstr "Registrar"
+
+#~ msgid "Lost your password?"
+#~ msgstr "Perdeu sua senha?"
+
+#~ msgid "Publicações"
+#~ msgstr "Publicações"
+
+#~ msgid "Nothing Found"
+#~ msgstr "Nada encontrado"
+
+#~ msgid ""
+#~ "Sorry, but nothing matched your search criteria. Please try again with "
+#~ "some different keywords."
+#~ msgstr ""
+#~ "Desculpe, mas nada coincide com o critério de busca %s. Por favor, tente "
+#~ "novamente com algumas palavras diferentes."
+
+#~ msgid "eClass WP Themes"
+#~ msgstr "eClass"
+
+#~ msgid "https://www.eclass.com.br"
+#~ msgstr "https://www.eclass.com.br"
+
+#, fuzzy
+#~ msgid "%s "
+#~ msgstr "%1$s de %2$s"
+
+#~ msgid "script footer"
+#~ msgstr ""
+#~ "Theme by <a href=\"https://www.eclass.com.br/\"  target=\"_blank"
+#~ "\">eClass</a><style>div#wp-footer {background: #333946 !important;"
+#~ "padding: 5px; height: auto !important; overflow:auto !important; "
+#~ "margin:0 !important;text-align: center;color: #576584 !important; display:"
+#~ "block !important; visibility:visible !important;opacity:1 !important;  z-"
+#~ "index:9999 !important; border-top:1px solid rgba(255,255,255,.051) !"
+#~ "important;}div#wp-footer a {color: #576584 !important;}</style>"
+
+#, fuzzy
+#~ msgid "Footer Menu"
+#~ msgstr "Conteúdo do Rodapé:"
+
+#~ msgid "<span class=\"%1$s\">Posted in</span> %2$s"
+#~ msgstr "<span class=\"%1$s\">Postado em</span> %2$s"
+
+#, fuzzy
+#~ msgctxt "Taxonomy General Name"
+#~ msgid "Categorias"
+#~ msgstr "Categorias"
+
+#, fuzzy
+#~ msgctxt "Taxonomy Singular Name"
+#~ msgid "Categoria"
+#~ msgstr "Categorias"
+
+#, fuzzy
+#~ msgid "Categorias"
+#~ msgstr "Categorias"
+
+#, fuzzy
+#~ msgid "Todos categorias"
+#~ msgstr "Categorias"
+
+#, fuzzy
+#~ msgid "Ver categoria"
+#~ msgstr "Categorias"
+
+#, fuzzy
+#~ msgid "eClass WordPress Themes"
+#~ msgstr "eClass WP Themes"
+
+#~ msgid ""
+#~ "This is the default sidebar, visible on 2 or 3 column layouts. If no "
+#~ "widgets are active, the default theme widgets will be displayed instead."
+#~ msgstr ""
+#~ "Esta é o barra lateral padrão, somente aparecerá se existir widgets aqui."
+
+#~ msgid "This sidebar is active only on a 3 column setup."
+#~ msgstr "Esta barra lateral é ativo somente em uma configuração de 3 coluna."
+
+#~ msgid "Header Widget Area"
+#~ msgstr "Área do Cabeçalho para Widget"
+
+#~ msgid ""
+#~ "The header widget area. Use the unique widget ids to control the design "
+#~ "and position of individual widgets with CSS code."
+#~ msgstr ""
+#~ "A área de widget do cabeçalho. Use os ids únicos do widget para controlar "
+#~ "a concepção e a posição dos elementos individuais com código CSS."
+
+#~ msgid "First Navigation Widget Area"
+#~ msgstr "Primeira área para widgets na barra do menu"
+
+#~ msgid "This sidebar is displayed before the horizontal menu."
+#~ msgstr "Esta área é exibida antes do menu horizontal."
+
+#~ msgid "Second Navigation Widget Area"
+#~ msgstr "Segunda área para widgets na barra do menu"
+
+#~ msgid "This sidebar is displayed after the horizontal menu."
+#~ msgstr "Esta área é exibida depois do menu horizontal."
+
+#~ msgid "First Top Widget Area"
+#~ msgstr "Primeira área superior de Widget"
+
+#~ msgid "This sidebar is displayed above the main content."
+#~ msgstr "Esta sidebar é exibida acima do conteúdo principal."
+
+#~ msgid "Second Top Widget Area"
+#~ msgstr "Segunda área superior de Widget"
+
+#~ msgid "First Bottom Widget Area"
+#~ msgstr "Primeira área inferior de Widget"
+
+#~ msgid "This sidebar is displayed below the main content."
+#~ msgstr "Esta sidebar é exibida abaixo do conteúdo principal."
+
+#~ msgid "Second Bottom Widget Area"
+#~ msgstr "Segunda área inferior de Widget"
+
+#~ msgid "First Footer Widget Area"
+#~ msgstr "Primeira área de widget de rodapé"
+
+#~ msgid ""
+#~ "The first footer widget area. You can add a text widget for custom footer "
+#~ "text."
+#~ msgstr ""
+#~ "A primeira área Widget rodapé. Você pode adicionar um widget de texto "
+#~ "para texto de rodapé personalizado."
+
+#~ msgid "Second Footer Widget Area"
+#~ msgstr "Segunda Área de Widget do Rodapé"
+
+#~ msgid "The second footer widget area."
+#~ msgstr "Segunda Área de Widget do Rodapé"
+
+#~ msgid "Third Footer Widget Area"
+#~ msgstr "Terceira Área de Widget do Rodapé"
+
+#~ msgid "The third footer widget area."
+#~ msgstr "Terceira área de widget de rodapé"
+
+#~ msgid "Fourth Footer Widget Area"
+#~ msgstr "Quarta Área do Widget de Rodapé"
+
+#~ msgid "The fourth footer widget area."
+#~ msgstr "Quarta área de widget de rodapé"
+
+#~ msgid "Footer 1 Widget Area"
+#~ msgstr "Área do Widget de Rodapé"
+
+#~ msgid "The custom footer widget area."
+#~ msgstr "A área Widget rodapé personalizado."
+
+#~ msgid "Camila"
+#~ msgstr "Camila"
+
+#~ msgid ""
+#~ "Thema para Wordpress, responsivo,  em Português, Design inovador e "
+#~ "moderno."
+#~ msgstr "Tema para Wordpress, responsivo."
